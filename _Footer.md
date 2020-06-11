@@ -1,12 +1,12 @@
 首先添加依赖
 
-
+`
 	implementation 'com.github.YingJie0712:AddressSelector:1.0.0'
-
+`
 
 混淆规则，缺少此部分混淆打包之后不能正常使用
 
-
+`
 	-keepclassmembers class * implements android.os.Parcelable {
 	    public <fields>;
 	    private <fields>;
@@ -17,11 +17,11 @@
 	}
 	
 	-keep class com.yingjie.addressselector.api.* {*;}
-
+`
 
 调用方法
 
-
+`
 	/**
 	 * context
 	 * type     ADD：打开之后重新选择地址  EDIT：打开之后显示已选地址
@@ -37,3 +37,4 @@
 	                
 	    }
 	});
+`
